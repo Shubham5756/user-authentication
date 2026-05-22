@@ -92,6 +92,7 @@ app.post("/login", async (req, res) => {
 
   res.json({
     token,
+    email: user.email,
     message: "Login Success",
   });
 });
